@@ -19,5 +19,5 @@ More articles on [Medium](https://marek-rozmus.medium.com).
  
 ## Contact
  
-[LinkedIn](https://www.linkedin.com/in/marek-rozmus/) · [Email](mailto:marek.rozmus@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/marek-rozmus/)
  
